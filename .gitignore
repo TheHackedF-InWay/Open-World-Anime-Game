@@ -1,0 +1,8 @@
+# Studio holds places. Rojo syncs the source in git.
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+sourcemap.json
+
+.DS_Store
