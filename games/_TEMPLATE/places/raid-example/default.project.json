@@ -1,0 +1,28 @@
+{
+  "name": "template-raid-example",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "Shared": {
+        "$path": "../../src/ReplicatedStorage/Shared"
+      },
+      "RaidPlace": {
+        "$path": "src/ReplicatedStorage/RaidPlace.luau"
+      },
+      "Packages": {
+        "$className": "Folder",
+        "Shared": {
+          "$path": "../../../../packages/shared/src"
+        }
+      }
+    },
+    "ServerScriptService": {
+      "$path": "../../src/ServerScriptService"
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "$path": "../../src/StarterPlayer/StarterPlayerScripts"
+      }
+    }
+  }
+}

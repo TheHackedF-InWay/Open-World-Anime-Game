@@ -1,0 +1,6 @@
+---
+description: Shared rules for every model working in this repo
+alwaysApply: true
+---
+
+Read AGENTS.md before any change. If the task names a game, work only in that games/<slug>/ folder and read its AGENTS.md and the spec first. Specs live in the game's docs/specs and override chat.
